@@ -24,3 +24,4 @@
 - Added a subtle animated aurora drift effect to the page background with reduced-motion fallback.
 - Increased background aurora motion and brightness so the animation is clearly visible.
 - Rebuilt the background animation using a dedicated aurora layer for reliable visible motion across browsers.
+- Added Docker container support with Nginx, health check endpoint, and port mapping `25009:80`.

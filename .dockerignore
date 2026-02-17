@@ -1,0 +1,12 @@
+.git
+.gitignore
+README.md
+
+docs/
+specs/
+templates/
+
+changelog.md
+
+**/.DS_Store
+**/Thumbs.db

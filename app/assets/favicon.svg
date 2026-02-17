@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TableTalk icon">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19d2ff" />
+      <stop offset="100%" stop-color="#0078ff" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="#081830" />
+  <circle cx="64" cy="49" r="20" fill="none" stroke="url(#g)" stroke-width="8" />
+  <rect x="58" y="67" width="12" height="30" rx="6" fill="url(#g)" />
+  <rect x="43" y="95" width="42" height="9" rx="4.5" fill="#8cefff" />
+</svg>

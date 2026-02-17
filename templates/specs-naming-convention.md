@@ -1,0 +1,1 @@
+1. filenames should have the following format: <seq>-<spec-definition>.md (e.g.: 001-app-shell.md)
